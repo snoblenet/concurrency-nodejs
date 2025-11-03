@@ -32,20 +32,20 @@ Each module includes:
 
 ### Module List
 
-| Status | Module             | Script                       | Focus                                       |
-| ------ | ------------------ | ---------------------------- | ------------------------------------------- |
-| ⬜ 0%  | abort-controller   | `npm run abort-controller`   | Cancellation and timeout handling           |
-| ⬜ 0%  | async-generators   | `npm run async-generators`   | Async iteration and composable patterns     |
-| ⬜ 0%  | concurrency-limits | `npm run concurrency-limits` | Rate limiting and resource management       |
-| ⬜ 0%  | error-handling     | `npm run error-handling`     | Error patterns in concurrent code           |
-| ⬜ 0%  | events             | `npm run events`             | Event-driven vs request-driven architecture |
-| ⬜ 0%  | promises           | `npm run promises`           | Promise combinators and error semantics     |
-| ⬜ 0%  | resource-cleanup   | `npm run resource-cleanup`   | Cleanup, lifecycle management, memory leaks |
-| ⬜ 0%  | streams            | `npm run streams`            | Streams, backpressure, flow control         |
-| 🟨 60% | ticks              | `npm run ticks`              | Event loop phases and async patterns        |
-| 🟨 60% | workers            | `npm run workers`            | Worker threads, multi-threaded concurrency  |
+| %   | Module             | Script                       | Focus                                       |
+| --- | ------------------ | ---------------------------- | ------------------------------------------- |
+| ⬜  | abort-controller   | `npm run abort-controller`   | Cancellation and timeout handling           |
+| ⬜  | async-generators   | `npm run async-generators`   | Async iteration and composable patterns     |
+| ⬜  | concurrency-limits | `npm run concurrency-limits` | Rate limiting and resource management       |
+| ⬜  | error-handling     | `npm run error-handling`     | Error patterns in concurrent code           |
+| ⬜  | events             | `npm run events`             | Event-driven vs request-driven architecture |
+| ⬜  | promises           | `npm run promises`           | Promise combinators and error semantics     |
+| ⬜  | resource-cleanup   | `npm run resource-cleanup`   | Cleanup, lifecycle management, memory leaks |
+| ⬜  | streams            | `npm run streams`            | Streams, backpressure, flow control         |
+| 🟨  | ticks              | `npm run ticks`              | Event loop phases and async patterns        |
+| 🟨  | workers            | `npm run workers`            | Worker threads, multi-threaded concurrency  |
 
-**Status Legend:** ⬜ 0% · 🟥 20% · 🟧 40% · 🟨 60% · 🟩 80% · 🟢 100%
+**% Completition:** ⬜ 0% · 🟥 20% · 🟧 40% · 🟨 60% · 🟩 80% · 🟢 100%
 
 ## How to Use
 
