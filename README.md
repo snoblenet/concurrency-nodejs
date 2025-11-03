@@ -1,9 +1,12 @@
 # Concurrency in Node.js
 
-⚠️ **Work in Progress** - 2 of 10 modules have executable code. All modules
-deliberately include "To Do" items for practice and experimentation.
+⚠️ **Work in Progress**
 
-A practice and reference project for understanding Node.js concurrency patterns.
+2 of 10 modules have executable code.
+
+All modules deliberately include "To Do" items for practice and experimentation.
+
+This is a practice and reference project for studying Node.js concurrency patterns.
 
 ## Quick Start
 
