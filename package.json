@@ -1,0 +1,31 @@
+{
+  "name": "async-test",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "scripts": {
+    "abort-controller": "ts-node ./abort-controller.ts",
+    "async-generators": "ts-node ./async-generators.ts",
+    "check": "tsc --noEmit",
+    "concurrency-limits": "ts-node ./concurrency-limits.ts",
+    "error-handling": "ts-node ./error-handling.ts",
+    "events": "ts-node ./events.ts",
+    "format": "prettier . --write --ignore-path=.gitignore",
+    "prepare": "husky",
+    "promises": "ts-node ./promises.ts",
+    "resource-cleanup": "ts-node ./resource-cleanup.ts",
+    "streams": "ts-node ./streams.ts",
+    "ticks": "ts-node ./ticks.ts",
+    "workers": "ts-node ./workers.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^24.9.2",
+    "chalk": "^5.3.0",
+    "husky": "^9.1.7",
+    "prettier": "^3.6.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
